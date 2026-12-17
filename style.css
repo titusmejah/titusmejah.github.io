@@ -349,10 +349,6 @@ nav.scrolled { box-shadow: 0 4px 30px rgba(0,0,0,.4); }
     background: var(--card); border: 1px solid var(--border);
     border-radius: 14px; padding: 1.5rem; flex: 1;
 }
-.tl-date {
-    font-size: .78rem; color: var(--cyan); font-weight: 600;
-    letter-spacing: .5px; text-transform: uppercase; margin-bottom: .4rem;
-}
 .tl-body h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: .2rem; }
 .tl-body h4 { font-size: .88rem; color: var(--muted); font-weight: 500; margin-bottom: .8rem; }
 .tl-body p { color: var(--muted); font-size: .9rem; line-height: 1.65; margin-bottom: .75rem; }
