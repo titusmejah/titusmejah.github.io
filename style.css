@@ -373,8 +373,9 @@ nav.scrolled { box-shadow: 0 4px 30px rgba(0,0,0,.4); }
     font-size: 1.3rem; margin-bottom: 1.2rem;
 }
 .edu-card h3 { font-size: .98rem; font-weight: 700; margin-bottom: .5rem; line-height: 1.4; }
-.edu-inst { font-size: .85rem; color: var(--cyan); font-weight: 500; margin-bottom: .3rem; }
-.edu-year { font-size: .8rem; color: var(--muted); margin-bottom: .7rem; }
+.edu-inst { font-size: .85rem; color: var(--cyan); font-weight: 500; margin-bottom: .7rem; line-height: 1.6; }
+.edu-inst .edu-sep { color: var(--muted); margin: 0 .25rem; }
+.edu-year { color: var(--muted); font-weight: 400; }
 .edu-detail { font-size: .85rem; color: var(--muted); line-height: 1.65; }
 
 .contact-section {
